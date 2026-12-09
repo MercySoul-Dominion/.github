@@ -11,6 +11,12 @@ MercySoul Dominion develops practical software and AI-enabled systems with a foc
 - **MercySoul OS** — the JavaScript orchestration and governance codebase for routing workflows, applying authorization boundaries, and recording verifiable outcomes.
 - **Creative technology** — tools and workflows for creators, entrepreneurs, and organizations.
 
+## Flagship engineering project
+
+**[MercySoul OS & Vision Brain](https://github.com/kuyoung44/mercysoul)** — the founder-led engineering repository containing the platform's application code, AI orchestration work, governance controls, tests, and technical documentation.
+
+See the [public project index](https://github.com/MercySoul-Dominion/.github/blob/main/README.md) for the roadmap and architecture links.
+
 ## Engineering principles
 1. **Evidence before claims:** distinguish designed, implemented, tested, and live-verified capabilities.
 2. **Human authority:** consequential actions require explicit, scoped approval.
